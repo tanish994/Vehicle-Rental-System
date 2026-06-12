@@ -1,4 +1,4 @@
-Vehicle Rental System
+Vehicle Rental System.
 This is a Java based project on the management of vehicle renting system. It assist in controlling the customers, cars and reservation in convenient manner. It substitute manual labor with computerized system.
 
 Features
